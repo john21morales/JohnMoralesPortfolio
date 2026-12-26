@@ -1,228 +1,248 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en-CA">
 <head>
-    <title>John Morales</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="John Morales Looking for Analytic & Data Related Roles">
-    <meta name="author" content="">
-    <link rel="stylesheet" href="css/kube.min.css" />
-    <link rel="stylesheet" href="css/font-awesome.min.css" />
-    <link rel="stylesheet" href="css/custom.min.css" />
-    <link rel="shortcut icon" href="img/favicon.ico" />
-    <link href='https://fonts.googleapis.com/css?family=Playfair+Display+SC:700' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
-    <style>
-        .intro h1:before {
-            /* Edit this with your name or anything else */
-            content: 'JM';
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0b">
+  <meta name="description" content="John Morales is a System Support Specialist at Infinite Investment Systems Ltd. in Toronto. Explore his portfolio of data analysis, visualization, and investment performance projects.">
+  <title>John Morales — System Support Specialist</title>
+  <link rel="icon" href="img/iis-icon.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <div class="main-nav">
-        <div class="container">
-            <header class="group top-nav">
-                <div class="navigation-toggle" data-tools="navigation-toggle" data-target="#navbar-1">
-                    <span class="logo">JOHN</span>
-                </div>
-                <nav id="navbar-1" class="navbar item-nav">
-                    <ul>
-                        <li class="active"><a href="#about">About</a></li>
-                        <li><a href="#experiences">Data Projects</a></li>
-                        <li><a href="#achievements">Work Experience</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                    </ul>
-                </nav>
-            </header>
-        </div>
+  <header id="about" class="wrap">
+    <div class="topline">
+      <span class="mark" aria-hidden="true">
+        <img src="img/iis-logo-white.png" width="1000" height="400" alt="">
+      </span>
+      <nav aria-label="Portfolio">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#experiences">Projects</a>
+        <a href="#achievements">Experience</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <div class="location">
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
+          <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.75" ry="10"/><path d="M2 12H22M3.7 6.5Q12 8.6 20.3 6.5M3.7 17.5Q12 15.4 20.3 17.5"/>
+        </svg>
+        <span>Toronto, ON</span>
+        <span id="clock" class="mono"></span>
+      </div>
     </div>
+    <h1><img class="wordmark" src="wordmark.svg" width="1089" height="154" alt="John Morales"></h1>
+    <div class="introduction">
+      <div class="person">
+        <img class="portrait" src="img/ava.png" width="64" height="64" alt="">
+        <div>
+          <p class="role">System Support Specialist</p>
+          <p class="company">Infinite Investment Systems Ltd.</p>
+        </div>
+      </div>
+      <p class="bio">I help investment teams measure portfolio performance, reconcile trades, and automate reporting in Harmony.</p>
+    </div>
+  </header>
 
-    <!-- Introduction -->
-    <div class="intro section" id="about">
-        <div class="container">
-            <p>Hi, I’m John Morales and welcome to my Portfolio Website!</p>
-            <div class="units-row units-split wrap">
-                <div class="unit-20">
-                    <img src="img/ava.png" alt="Avatar">
-                </div>
-                <div class="unit-80">
-                    <h1>Let me help you with<br><span id="typed"></span></h1>
-                </div>
-                <p>
-                    I am a recent graduate from the University of Toronto where I majored in Statistics and received an honours Bachelor of Science. My education focused heavily on the theory of statistical practices, and I am now expanding my skill sets to include practical data tools like SQL, Power BI, Tableau, and Python.
-                </p>
-                <p>
-                    Please click on my project's title to view them!
-                </p>
+  <main>
+    <section id="experiences" class="wrap gallery" aria-labelledby="project-heading">
+      <div class="section-head">
+        <h2 id="project-heading">Data projects <sup class="mono">09</sup></h2>
+        <div class="views" role="group" aria-label="Project layout" hidden>
+          <button type="button" data-view="grid" aria-controls="projects" aria-pressed="true">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M0 0H6.6V6.6H0ZM9.4 0H16V6.6H9.4ZM0 9.4H6.6V16H0ZM9.4 9.4H16V16H9.4Z"/></svg>
+            Grid
+          </button>
+          <button type="button" data-view="list" aria-controls="projects" aria-pressed="false">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M0 2.5H16M0 8H16M0 13.5H16"/></svg>
+            List
+          </button>
+        </div>
+      </div>
+      <ul id="projects" data-layout="grid">
+          <li>
+            <a class="project" href="https://quilt-cobalt-d3e.notion.site/Performance-Notes-197ae5c24fc7804bb50cfb6bdc79b151">
+              <span class="cover">
+                <img src="photos/portfolio-returns.jpg" width="1024" height="508" alt="" decoding="async">
+              </span>
+              <h3>TWR vs IRR Notes</h3>
+              <span class="tool">Performance measurement</span>
+              <span class="destination">Notion</span>
+              <time>2024</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://www.youtube.com/watch?v=fkoOMfl5m_0">
+              <span class="cover">
+                <img src="photos/attrition.jpg" width="1024" height="508" alt="" decoding="async">
+              </span>
+              <h3>Attrition &amp; Performance Dashboard</h3>
+              <span class="tool">Power BI</span>
+              <span class="destination">YouTube</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://www.kaggle.com/code/john21morales/notebook8a90c32055">
+              <span class="cover">
+                <img src="photos/plantish.jpg" width="1024" height="508" alt="" decoding="async">
+              </span>
+              <h3>Plantish Sales Analysis</h3>
+              <span class="tool">Python</span>
+              <span class="destination">Kaggle</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://www.kaggle.com/john21morales/nobel-prize-data-exploration-jm">
+              <span class="cover">
+                <img src="photos/nobel.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>Nobel Prize Data Exploration</h3>
+              <span class="tool">Python</span>
+              <span class="destination">Kaggle</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://www.kaggle.com/john21morales/android-apps-data-exploration-jm">
+              <span class="cover">
+                <img src="photos/android.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>Android App Data Exploration</h3>
+              <span class="tool">Python</span>
+              <span class="destination">Kaggle</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://quilt-cobalt-d3e.notion.site/SQL-Case-Study-What-were-the-years-that-had-the-best-video-game-releases-c07da6f4d184419a9f9e1a12cc50209c">
+              <span class="cover">
+                <img src="photos/games.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>Best Years for Video Game Releases</h3>
+              <span class="tool">PostgreSQL</span>
+              <span class="destination">Notion</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://public.tableau.com/views/COVID19VACCINETRACKER/GlobalVaccineTracker?:language=en-US&amp;publish=yes&amp;:display_count=n&amp;:origin=viz_share_link">
+              <span class="cover">
+                <img src="photos/vaccine.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>COVID-19 Vaccine Tracker</h3>
+              <span class="tool">Tableau</span>
+              <span class="destination">Tableau</span>
+              <time>2023</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="pdfs/STAC67_CaseStudy_Group8.pdf">
+              <span class="cover">
+                <img src="photos/seoul.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>Seoul Bike Share Analysis</h3>
+              <span class="tool">RStudio</span>
+              <span class="destination">PDF</span>
+              <time>2022</time>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="pdfs/Time Series Questions.pdf">
+              <span class="cover">
+                <img src="photos/time-series.jpg" width="1024" height="508" alt="" loading="lazy" decoding="async">
+              </span>
+              <h3>Shumway Time Series Questions</h3>
+              <span class="tool">RStudio</span>
+              <span class="destination">PDF</span>
+              <time>2022</time>
+            </a>
+          </li>
+      </ul>
+    </section>
+
+    <div class="paper">
+      <section id="achievements" class="wrap details" aria-labelledby="work-heading">
+        <h2 id="work-heading">Experience<br> &amp; education</h2>
+        <div class="timeline">
+          <article>
+            <h3>Infinite Investment Systems Ltd.</h3>
+            <div class="position">
+              <h4>System Support Specialist</h4>
+              <p class="date"><time datetime="2026-12">Dec 2026</time> – Present</p>
             </div>
-        </div>
-    </div>
-
-    <!-- Projects -->
-    <div class="work section second" id="experiences">
-        <div class="container">
-            <h1>Data<br>Projects</h1>
-
-            <!-- TWR vs IRR notes moved to top -->
-            <ul class="work-list">
-                <li>2024</li>
-                <li>
-                  <a href="https://quilt-cobalt-d3e.notion.site/Performance-Notes-197ae5c24fc7804bb50cfb6bdc79b151">
-                    TWR vs IRR notes
-                  </a>
-                </li>
-                <li>Performance Measurement</li>
-            </ul>
-
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://www.youtube.com/watch?v=fkoOMfl5m_0">Attrition and Performance Tracker Dashboard</a></li>
-                <li>Power BI</li>
-            </ul>
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://www.kaggle.com/code/john21morales/notebook8a90c32055">Sales Analysis : Plantish (e-commerce)</a></li>
-                <li>Python</li>
-            </ul>
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://www.kaggle.com/john21morales/nobel-prize-data-exploration-jm">Data Exploration : Nobel Prize Data</a></li>
-                <li>Python</li>
-            </ul>
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://www.kaggle.com/john21morales/android-apps-data-exploration-jm">Data Exploration : Android Apps Data</a></li>
-                <li>Python</li>
-            </ul>
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://quilt-cobalt-d3e.notion.site/SQL-Case-Study-What-were-the-years-that-had-the-best-video-game-releases-c07da6f4d184419a9f9e1a12cc50209c">What years had the best video game releases?</a></li>
-                <li>postgreSQL</li>
-            </ul>
-            <ul class="work-list">
-                <li>2023</li>
-                <li><a href="https://public.tableau.com/views/COVID19VACCINETRACKER/GlobalVaccineTracker?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link">COVID Vaccine Tracker</a></li>
-                <li>Tableau</li>
-            </ul>
-            <ul class="work-list">
-                <li>2022</li>
-                <li><a href="pdfs/STAC67_CaseStudy_Group8.pdf">Seoul Bike Share Analysis</a></li>
-                <li>RStudio</li>
-            </ul>
-            <ul class="work-list">
-                <li>2022</li>
-                <li><a href="pdfs/Time Series Questions.pdf">Time Series Shumway Questions</a></li>
-                <li>RStudio</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Work & Education -->
-    <div class="award section second" id="achievements">
-        <div class="container">
-            <h1>Work &amp;<br>Education</h1>
-
-            <!-- Newer Roles (Summaries from your LinkedIn snippet) -->
-            <ul class="award-list list-flat">
-                <li>2023 - Present</li>
-                <li>Infinite Investment Systems</li>
-                <li>System Support Associate</li>
-                <li>
-                    Assist portfolio managers in using Harmony, a cloud-based portfolio management system.
-                    Responsibilities include creating financial reports, troubleshooting software issues, and
-                    reconciling funds transfer pricing (FTP) data from the custodian.
-                </li>
-            </ul>
-
-            <ul class="award-list list-flat">
-                <li>2023 - 2024</li>
-                <li>Plantish Future</li>
-                <li>Data Analyst</li>
-                <li>
-                    Performed data cleaning and analysis on multi-year sales from e-commerce platforms
-                    (Etsy, Shopify, Faire) to enable inventory analysis. Created Excel files (via Python)
-                    that highlighted 80-15-5 ABC inventory categorization, and used Kaggle notebooks for
-                    deeper insights into revenue, buying trends, and inventory metrics. Queried data in
-                    BigQuery to fix data entry issues and enhance dashboard reporting. Created Power BI
-                    and Looker Studio dashboards to help colleagues explore performance KPIs of product SKUs.
-                </li>
-            </ul>
-
-            <ul class="award-list list-flat">
-                <li>November 2022</li>
-                <li>University of Toronto</li>
-                <li>Honors Bachelor of Science : Statistics Major</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Technical Skills -->
-    <div class="skills section second" id="skills">
-        <div class="container">
-            <h1>Technical<br>Skills</h1>
-            <ul class="skill-list list-flat">
-                <li>Data Visualization</li>
-                <li>Power BI / Tableau</li>
-            </ul>
-            <ul class="skill-list list-flat">
-                <li>Data Analysis</li>
-                <li>Python / R / SQL</li>
-            </ul>
-            <ul class="skill-list list-flat">
-                <li>Financial Knowledge</li>
-                <li>CRM & Client Data Management, Portfolio & Fund Reconciliation, Client Reporting</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Quote -->
-    <div class="quote">
-        <div class="container text-centered">
-            <h1>Unveiling Narratives through Data.</h1>
-        </div>
-    </div>
-
-    <footer>
-        <div class="container">
-            <div class="units-row">
-                <div class="unit-50">
-                    <p>Let's Connect!</p>
-                </div>
-                <div class="unit-50">
-                    <ul class="social list-flat right">
-                        <li><a href="mailto:john21morales@gmail.com"><i class="fa fa-send"></i></a></li>
-                        <li><a href="https://twitter.com/jmstatswebdev"><i class="fa fa-twitter"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/johnjmorales/"><i class="fa fa-linkedin"></i></a></li>
-                        <li><a href="https://github.com/john21morales"><i class="fa fa-github"></i></a></li>
-                    </ul>
-                </div>
+            <p>I investigate discrepancies in portfolio returns, investment accounting, and trade processing in Harmony. I use SQL to trace differences between portfolio records and custodian data.</p>
+            <p>I also build automated workflows, custom reports, and data integrations. I work with investment professionals and developers to define requirements and test changes.</p>
+            <div class="position previous">
+              <h4>System Support Associate</h4>
+              <p class="date"><time datetime="2023-09">Sep 2023</time> – <time datetime="2026-12">Dec 2026</time></p>
             </div>
+            <p>I helped portfolio managers use Harmony, troubleshoot reporting issues, and reconcile accounts with custodian records.</p>
+          </article>
+          <article>
+            <h3>Plantish Future</h3>
+            <div class="position">
+              <h4>Data Analyst</h4>
+              <p class="date"><time datetime="2023-08">Aug 2023</time> – <time datetime="2024-01">Jan 2024</time></p>
+            </div>
+            <p>I cleaned four years of Etsy, Shopify, and Faire sales data in BigQuery. I used Python to analyse buying trends and generate Excel reports that group inventory by its share of sales. I also built Power BI and Looker Studio dashboards to track revenue by product.</p>
+          </article>
+          <article>
+            <h3>University of Toronto</h3>
+            <div class="position">
+              <h4>Honours Bachelor of Science</h4>
+              <p class="date"><time datetime="2019-09">Sep 2019</time> – <time datetime="2022-11">Nov 2022</time></p>
+            </div>
+            <p>Major in Statistics with minors in Economics and Psychology.</p>
+          </article>
         </div>
-    </footer>
+      </section>
 
-    <!-- Javascript -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/typed.min.js"></script>
-    <script src="js/kube.min.js"></script>
-    <script src="js/site.js"></script>
-    <script>
-        function newTyped(){}
-        $(function(){
-            $("#typed").typed({
-                // Change to edit type effect
-                strings: ["Financial Reports", "Problem Solving", "Data Analysis", "Data Modelling"],
-                typeSpeed:90,
-                backDelay:700,
-                contentType:"html",
-                loop:true,
-                resetCallback:function(){ newTyped(); }
-            });
-            $(".reset").click(function(){
-                $("#typed").typed("reset");
-            });
-        });
-    </script>
+      <section id="skills" class="wrap details" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical<br> skills</h2>
+        <dl class="skill-list">
+          <div>
+            <dt>Investment systems</dt>
+            <dd>Harmony, portfolio and fund reconciliation, performance measurement, client reporting, CRM and client data management</dd>
+          </div>
+          <div>
+            <dt>Data analysis</dt>
+            <dd>SQL, Python, R, BigQuery, Excel</dd>
+          </div>
+          <div>
+            <dt>Data visualization</dt>
+            <dd>Power BI, Tableau, Looker Studio</dd>
+          </div>
+          <div>
+            <dt>Generative AI</dt>
+            <dd>Prompt engineering, context management, and response evaluation with ChatGPT, Claude, and Gemini</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap contact">
+      <h2>Get in touch</h2>
+      <a class="email" href="mailto:john21morales@gmail.com">john21morales@gmail.com</a>
+    </div>
+    <div class="footer-band">
+      <div class="wrap footline">
+        <div class="credit">
+          <span class="mark" aria-hidden="true">
+            <img src="img/iis-logo-white.png" width="1000" height="400" alt="">
+          </span>
+          <small>© <span id="year">2026</span> John Morales</small>
+        </div>
+        <ul class="socials">
+          <li><a href="https://twitter.com/jmstatswebdev">Twitter</a></li>
+          <li><a href="https://www.linkedin.com/in/johnjmorales/">LinkedIn</a></li>
+          <li><a href="https://github.com/john21morales">GitHub</a></li>
+        </ul>
+        <button type="button" class="back" hidden>Back to top</button>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
